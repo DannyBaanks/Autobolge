@@ -33,3 +33,4 @@ runs/
 # Los objetos en pub/anchors/, pub/traces/, pub/manifests/ son
 # content-addressed y pequeños; el index.json referencia runs/ (gitignored).
 pub/index.json
+/.isymcp-duet
